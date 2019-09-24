@@ -30,9 +30,14 @@ https://github.com/apache/lucene-solr/blob/master/solr/example/films/films.csv
 ![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Films/5_limited_columns.JPG)  
 2. Books DatasetDataset:  
  https://github.com/apache/lucene-solr/blob/master/solr/example/exampledocs/books.csv
+* books with scifi
 ![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Books/1_books-scifi.PNG)  
+* books with author
 ![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Books/2_books_Price%206%20to%208%20and%20author%20issac.PNG)  
-![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Books/3_books_author%20george.PNG)  
+* wild card with George as Author
+![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Books/3_books_author%20george.PNG) 
+* Proximity 
 ![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Books/4_books_Proximity.PNG)  
+* exact match
 ![](https://github.com/charantej224/icp6_bigdata_hadoop_lucene_solr/blob/master/images/Books/5_book.JPG)
 
